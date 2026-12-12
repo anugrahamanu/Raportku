@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
-  "url": "https://github.com/anugrahamanu/raportku/releases/latest",
-  "notes": "Rilis awal RaportKu v1.0.0 — Legger & Kalkulator Nilai Otomatis."
+  "version": "1.1.0",
+  "url": "https://github.com/anugrahamanu/Raportku/releases/latest",
+  "notes": "Pembaruan v1.1.0: Tambah fitur Ubah & Hapus Semester di Pengaturan Bobot, cek update otomatis, dan perbaikan UI."
 }
