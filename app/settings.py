@@ -2,7 +2,7 @@ import os
 from pathlib import Path
 from app.calculator import Komponen, KOMPONEN_DEFAULT
 
-APP_VERSION = "1.0.0"
+APP_VERSION = "1.1.0"
 # URL raw version.json di GitHub untuk cek update otomatis
 DEFAULT_UPDATE_URL = "https://raw.githubusercontent.com/anugrahamanu/raportku/main/version.json"
 
