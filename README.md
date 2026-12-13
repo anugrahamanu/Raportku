@@ -30,7 +30,10 @@ sudo apt update && sudo apt install -y curl && curl -L -o /tmp/raportku.deb http
    ```bash
    sudo apt update && sudo apt install -y ~/Downloads/raportku_1.1.0_amd64.deb
    ```
-4. Selesai! Buka **Menu Aplikasi → RaportKu**.
+4. Selesai! Buka **Menu Aplikasi → RaportKu**, atau buka lewat Terminal:
+   ```bash
+   /opt/raportku/raportku
+   ```
 
 ### Jika Aplikasi Tidak Mau Terbuka di Linux
 Pasang pustaka grafis Qt berikut lewat Terminal, lalu buka kembali **RaportKu**:
