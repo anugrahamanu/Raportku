@@ -32,6 +32,12 @@ sudo apt update && sudo apt install -y curl && curl -L -o /tmp/raportku.deb http
    ```
 4. Selesai! Buka **Menu Aplikasi → RaportKu**.
 
+### Jika Aplikasi Tidak Mau Terbuka di Linux
+Pasang pustaka grafis Qt berikut lewat Terminal, lalu buka kembali **RaportKu**:
+```bash
+sudo apt update && sudo apt install -y libxcb-cursor0 libegl1 libopengl0 libxkbcommon-x11-0
+```
+
 ---
 
 ## Update & Keamanan Data
