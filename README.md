@@ -6,6 +6,27 @@ Aplikasi desktop lintas platform (**Windows 10/11** dan **Linux**) untuk membant
 
 ---
 
+## Persyaratan Sistem (System Requirements)
+
+### Windows
+- **Sistem Operasi**: Windows 10 atau Windows 11 (**64-bit / x64**)
+- **RAM**: Minimal 2 GB (disarankan 4 GB+)
+- **Penyimpanan**: Minimal 150 MB ruang kosong
+- **Lainnya**: Tidak perlu meng-install Python (sudah termasuk di dalam `Setup_RaportKu.exe`). Koneksi internet hanya diperlukan untuk cek update otomatis.
+
+### Linux
+- **Arsitektur**: **64-bit (`x86_64` / `amd64`)**
+- **Distro yang didukung langsung lewat file `.deb`** *(GLIBC 2.35+)*:
+  - **MX Linux 23+**
+  - **Debian 12 (Bookworm) / Debian 13+**
+  - **Ubuntu 22.04 LTS / 24.04 LTS+**
+  - **Linux Mint 21 / 22+**, **Zorin OS 17+**, **Pop!_OS 22.04+**
+- **Distro Linux lain** *(Fedora, Arch, Manjaro, openSUSE, atau Linux versi lebih lama seperti MX-21 / Debian 11 / Ubuntu 20.04)*:
+  - Tetap bisa dijalankan dari kode sumber menggunakan **Python 3.11+**.
+- **RAM & Penyimpanan**: Minimal 2 GB RAM dan 150 MB ruang kosong.
+
+---
+
 ## Cara Install di Windows
 
 1. Buka halaman rilis terbaru: https://github.com/anugrahamanu/Raportku/releases/latest
