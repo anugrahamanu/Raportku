@@ -35,11 +35,29 @@ sudo apt update && sudo apt install -y curl && curl -L -o /tmp/raportku.deb http
    /opt/raportku/raportku
    ```
 
-### Jika Aplikasi Tidak Mau Terbuka di Linux
-Pasang pustaka grafis Qt berikut lewat Terminal, lalu buka kembali **RaportKu**:
-```bash
-sudo apt update && sudo apt install -y libxcb-cursor0 libegl1 libopengl0 libxkbcommon-x11-0
-```
+### Jika Aplikasi Tidak Mau Terbuka di Linux (Troubleshooting)
+
+1. **Pustaka grafis Qt belum terpasang** *(paling sering di MX Linux)*:
+   Jalankan perintah ini di Terminal lalu buka kembali **RaportKu**:
+   ```bash
+   sudo apt update && sudo apt install -y libxcb-cursor0 libegl1 libopengl0 libxkbcommon-x11-0
+   ```
+2. **Melihat pesan error persisnya**:
+   Jalankan langsung lewat Terminal:
+   ```bash
+   /opt/raportku/raportku
+   ```
+3. **Jika muncul error `GLIBC ... not found`** *(terjadi di Linux versi lama seperti MX-21 / Debian 11 / Ubuntu 20.04)*:
+   - Pastikan mengunduh `.deb` terbaru dari **Releases**.
+   - Jika Linux masih terlalu lama (GLIBC < 2.35), jalankan langsung dari kode sumber:
+     ```bash
+     git clone https://github.com/anugrahamanu/Raportku.git
+     cd Raportku
+     python3 -m venv .venv && source .venv/bin/activate
+     pip install -r requirements.txt
+     python3 main.py
+     ```
+4. **Pastikan komputer 64-bit (`x86_64`)**: Cek dengan `uname -m`. File `.deb` hanya mendukung Linux 64-bit.
 
 ---
 
