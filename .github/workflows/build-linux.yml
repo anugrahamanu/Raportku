@@ -61,6 +61,7 @@ jobs:
           Section: education
           Priority: optional
           Architecture: amd64
+          Depends: libxcb-cursor0, libegl1, libopengl0, libxkbcommon-x11-0
           Maintainer: Anugh Studio
           Description: RaportKu - Legger & Kalkulator Nilai Raport Otomatis
            Aplikasi desktop penghitung nilai raport otomatis untuk guru.
